@@ -49,6 +49,12 @@ bindsym $mod+Shift+space floating toggle
 # change focus between tiling / floating windows
 bindsym $mod+space focus mode_toggle
 
+# move the focused window to the scratchpad
+bindsym $mod+Shift+minus move scratchpad
+
+# show the scratchpad window
+bindsym $mod+minus scratchpad show
+
 # focus the parent container
 bindsym $mod+a focus parent
 
@@ -122,7 +128,7 @@ bindsym $mod+r mode "resize"
 
 bar {
         status_command i3status -c ~/.config/i3/i3status.conf
-        position top
+        position bottom
 }
 
 # class                 border  backgr. text    indicator child_border
